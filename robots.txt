@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://artworkbyme.com/sitemap.xml
